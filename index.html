@@ -12,6 +12,7 @@
 body{margin:0;background:#fbfdfe}
 a{color:#2358a5}a:hover{color:#16407c}
 .btn:hover{background:#1c4988!important;color:#fff!important}
+.inv:hover{background:#e6eef8!important;color:#16407c!important}.onblue:hover{color:#dbe8f8!important}
 .ghost:hover{border-color:#2358a5!important}
 html{scroll-padding-top:104px}
 .wa{transition:background-color .25s ease,box-shadow .25s ease}
@@ -21,7 +22,7 @@ html{scroll-padding-top:104px}
 .wa:focus-visible .walabel{max-width:190px;opacity:1;padding:0 18px 0 6px}
 @media (hover:hover){.wa:hover{background:#fff;box-shadow:0 8px 24px rgba(19,31,54,.24)}.wa:hover .walabel{max-width:190px;opacity:1;padding:0 18px 0 6px}}
 @media (prefers-reduced-motion:reduce){.wa,.walabel{transition:none}}
-@media (max-width:720px){.bar{padding:10px 24px 4px!important;gap:0 16px!important}.links{order:3;width:100%;justify-content:space-between}.wa{right:16px!important;bottom:16px!important}.by{padding-bottom:36px!important;padding-right:88px!important}}
+@media (max-width:720px){.bar{padding:10px 24px 4px!important;gap:0 16px!important}.links{order:3;width:100%;justify-content:space-between;flex-wrap:nowrap!important;gap:0 4px!important;font-size:13px!important}.links a{white-space:nowrap}.wa{right:16px!important;bottom:16px!important}.by{padding-bottom:36px!important;padding-right:88px!important}}
 @keyframes rise{from{opacity:0;transform:translateY(56px)}to{opacity:1;transform:none}}
 @media screen and (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}
 @supports (animation-timeline:view()){.rise{animation:rise ease-out both;animation-timeline:view();animation-range:entry 0% entry min(100%,340px)}}}
@@ -44,7 +45,9 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #00ad
 <a href="#top" aria-label="Pulse ORM home" style="display: flex"><img src="assets/logo.png" alt="Pulse ORM" style="width: 160px; height: 34px; display: block"></a>
 <nav aria-label="Main" class="links" style="margin-left: auto; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 28px; font-size: 15px; font-weight: 500">
 <a href="#features" style="color: #46556d; text-decoration: none; padding: 10px 0">What it does</a>
+<a href="#services" style="color: #46556d; text-decoration: none; padding: 10px 0">Services</a>
 <a href="#benefits" style="color: #46556d; text-decoration: none; padding: 10px 0">Benefits</a>
+<a href="#about" style="color: #46556d; text-decoration: none; padding: 10px 0">About</a>
 <a href="#access" style="color: #46556d; text-decoration: none; padding: 10px 0">Get access</a>
 </nav>
 <a href="https://pulseorm.com/login" class="ghost" style="font-size: 15px; font-weight: 500; color: #2358a5; text-decoration: none; padding: 10px 20px; border: 1px solid #c3d2e2; border-radius: 4px">Log in</a>
@@ -54,9 +57,12 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #00ad
 <section id="top" style="overflow: clip; background: #f3f8fb; border-bottom: 1px solid #dde6ee">
 <div style="max-width: 1216px; margin: 0 auto; padding: 88px 24px 0; display: flex; flex-direction: column; gap: 64px">
 <div style="display: flex; flex-wrap: wrap; align-items: flex-end; gap: 32px 64px">
-<h1 style="margin: 0; flex: 1 1 560px; min-width: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: clamp(36px, 5vw, 66px); line-height: 1.08; letter-spacing: -0.025em; text-wrap: balance">Your Google Business Profile, <span style="color: #2358a5">run from one place.</span></h1>
+<div style="flex: 1 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 0; font-size: 17px; font-weight: 600; color: #2358a5">Online reputation management for the AI search era</p>
+<h1 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: clamp(36px, 5vw, 66px); line-height: 1.08; letter-spacing: -0.025em; text-wrap: balance">Your Google Business Profile, <span style="color: #2358a5">run from one place.</span></h1>
+</div>
 <div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
-<p style="margin: 0; font-size: 19px; color: #46556d; text-wrap: pretty">Pulse ORM brings your listings, reviews, posts and local rankings into a single dashboard, then tells you what needs attention this week.</p>
+<p style="margin: 0; font-size: 19px; color: #46556d; text-wrap: pretty">Pulse ORM brings your listings, reviews, posts and local rankings into a single dashboard, then tells you what needs attention this week. Our in-house AI and local SEO strategists help put you in the Google map pack.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
 <a href="#access" class="btn" style="background: #2358a5; color: #ffffff; text-decoration: none; font-weight: 600; font-size: 16px; padding: 14px 26px; border-radius: 4px">Request sign-up</a>
 <a href="https://pulseorm.com/login" class="ghost" style="background: #ffffff; color: #131f36; text-decoration: none; font-weight: 600; font-size: 16px; padding: 13px 26px; border: 1px solid #c3d2e2; border-radius: 4px">Log in</a>
@@ -65,6 +71,15 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #00ad
 </div>
 <img src="assets/overview.webp" alt="Pulse ORM overview dashboard showing total listings, pending tasks, total reviews and a table of business listings with completion scores" style="display: block; width: 100%; height: auto; aspect-ratio: 1526 / 695; border: 1px solid #c9d7e4; border-bottom: 0; border-radius: 10px 10px 0 0; box-shadow: 0 24px 60px rgba(19, 31, 54, 0.14)">
 </div>
+</section>
+
+<section aria-label="Pulse ORM at a glance" style="background: #ffffff; border-bottom: 1px solid #dde6ee">
+<dl style="max-width: 1216px; margin: 0 auto; padding: 40px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 28px 40px">
+<div style="display: flex; flex-direction: column; gap: 4px"><dt style="font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: 26px; line-height: 1.2; letter-spacing: -0.02em; color: #2358a5">24/7</dt><dd style="margin: 0; font-size: 16px; color: #46556d">AI monitoring of listings, reviews and mentions</dd></div>
+<div style="display: flex; flex-direction: column; gap: 4px"><dt style="font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: 26px; line-height: 1.2; letter-spacing: -0.02em; color: #2358a5">In-house</dt><dd style="margin: 0; font-size: 16px; color: #46556d">Our own reputation tooling, not resold software</dd></div>
+<div style="display: flex; flex-direction: column; gap: 4px"><dt style="font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: 26px; line-height: 1.2; letter-spacing: -0.02em; color: #2358a5">Unified</dt><dd style="margin: 0; font-size: 16px; color: #46556d">One dashboard for reviews, maps and search</dd></div>
+<div style="display: flex; flex-direction: column; gap: 4px"><dt style="font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: 26px; line-height: 1.2; letter-spacing: -0.02em; color: #2358a5">UAE-rooted</dt><dd style="margin: 0; font-size: 16px; color: #46556d">Backed by Lunad Digital Portal LLC</dd></div>
+</dl>
 </section>
 
 <section id="features" style="max-width: 1216px; margin: 0 auto; padding: 112px 24px 0">
@@ -172,6 +187,67 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #00ad
 </div>
 </section>
 
+<section id="services" style="background: #f3f8fb; border-top: 1px solid #dde6ee; border-bottom: 1px solid #dde6ee;">
+<div style="max-width: 1216px; margin: 0 auto; padding: 104px 24px; display: flex; flex-direction: column; gap: 56px">
+<div class="rise" style="display: flex; flex-direction: column; gap: 20px; max-width: 760px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: clamp(30px, 3.8vw, 48px); line-height: 1.14; letter-spacing: -0.025em; text-wrap: balance">Everything you need to be found, chosen and trusted</h2>
+<p style="margin: 0; font-size: 19px; color: #46556d; text-wrap: pretty">Use the platform yourself, or have our team run it for you. Google Business Profile, SEO, social media, websites and reputation work, all from one team on one platform.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 52px 48px">
+<div class="rise" style="border-top: 1px solid #b9cbdd; padding-top: 20px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.35">Google My Business (GMB)</h3><p style="margin: 0; color: #46556d">Your Google Business Profile is your digital storefront. We optimise, monitor and grow it so more nearby customers find, call and visit you.</p><ul style="margin: 0; padding-left: 20px; color: #46556d; display: flex; flex-direction: column; gap: 6px"><li>Full profile setup, verification and optimisation</li><li>Weekly posts, offers, photos and Q&amp;A management</li><li>Review monitoring and map-pack ranking reports</li></ul></div>
+<div class="rise" style="border-top: 1px solid #b9cbdd; padding-top: 20px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.35">Social media marketing</h3><p style="margin: 0; color: #46556d">A consistent, on-brand social presence that builds trust and turns followers into customers on the platforms your audience uses.</p><ul style="margin: 0; padding-left: 20px; color: #46556d; display: flex; flex-direction: column; gap: 6px"><li>Content calendars and branded post creation</li><li>Community management and reply handling</li><li>Paid social campaigns with clear reporting</li></ul></div>
+<div class="rise" style="border-top: 1px solid #b9cbdd; padding-top: 20px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.35">Search engine optimisation (SEO)</h3><p style="margin: 0; color: #46556d">Technical, on-page and local SEO that lifts your rankings on Google and the AI assistants customers now ask for recommendations.</p><ul style="margin: 0; padding-left: 20px; color: #46556d; display: flex; flex-direction: column; gap: 6px"><li>Keyword research and competitor analysis</li><li>Technical audits and on-page optimisation</li><li>Local citations, backlinks and monthly reporting</li></ul></div>
+<div class="rise" style="border-top: 1px solid #b9cbdd; padding-top: 20px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.35">Website design</h3><p style="margin: 0; color: #46556d">Elegant, conversion-focused design that reflects your brand and makes it easy for visitors to contact or book you.</p><ul style="margin: 0; padding-left: 20px; color: #46556d; display: flex; flex-direction: column; gap: 6px"><li>Custom, mobile-first layouts</li><li>Brand-aligned visuals and typography</li><li>UX built around calls, bookings and enquiries</li></ul></div>
+<div class="rise" style="border-top: 1px solid #b9cbdd; padding-top: 20px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.35">Website development</h3><p style="margin: 0; color: #46556d">Fast, secure, search-ready websites and web apps that scale with your business, from brochure sites to booking and online stores.</p><ul style="margin: 0; padding-left: 20px; color: #46556d; display: flex; flex-direction: column; gap: 6px"><li>Responsive, high-performance builds</li><li>Forms, bookings, e-commerce and integrations</li><li>Hosting, security and ongoing maintenance</li></ul></div>
+<div class="rise" style="border-top: 1px solid #b9cbdd; padding-top: 20px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.35">Local search and geo-grid visibility</h3><p style="margin: 0; color: #46556d">Rank where it counts: the map pack your neighbours see. We track grid-level positions across every service area and close the gaps.</p><ul style="margin: 0; padding-left: 20px; color: #46556d; display: flex; flex-direction: column; gap: 6px"><li>Geo-grid rank tracking by neighbourhood</li><li>Citation cleanup and local landing pages</li><li>Competitor share-of-local-pack reporting</li></ul></div>
+<div class="rise" style="border-top: 1px solid #b9cbdd; padding-top: 20px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.35">Review generation and response</h3><p style="margin: 0; color: #46556d">A steady flow of honest, recent reviews, and replies that sound like your business rather than a script.</p><ul style="margin: 0; padding-left: 20px; color: #46556d; display: flex; flex-direction: column; gap: 6px"><li>Review invitations by SMS, email and QR</li><li>Sentiment routing and escalation alerts</li><li>Human-reviewed responses within 24 hours</li></ul></div>
+<div class="rise" style="border-top: 1px solid #b9cbdd; padding-top: 20px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.35">Google Business Profile management</h3><p style="margin: 0; color: #46556d">We keep your profile complete, current and consistent across every location, whether you have one or many.</p><ul style="margin: 0; padding-left: 20px; color: #46556d; display: flex; flex-direction: column; gap: 6px"><li>Categories, attributes, products and service areas</li><li>Weekly posts, offers and photo cadence</li><li>Q&amp;A seeding and multi-location governance</li></ul></div>
+<div class="rise" style="border-top: 1px solid #b9cbdd; padding-top: 20px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.35">Reputation defense</h3><p style="margin: 0; color: #46556d">When a review attack or crisis hits, speed decides the outcome. Our playbooks and policy expertise contain the damage.</p><ul style="margin: 0; padding-left: 20px; color: #46556d; display: flex; flex-direction: column; gap: 6px"><li>Policy-compliant removal requests</li><li>Suppression strategy for damaging results</li><li>Crisis response and holding statements</li></ul></div>
+<div class="rise" style="border-top: 1px solid #b9cbdd; padding-top: 20px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.35">AI content and digital PR</h3><p style="margin: 0; color: #46556d">Content built to be cited by search engines and by the AI assistants customers increasingly ask for recommendations.</p><ul style="margin: 0; padding-left: 20px; color: #46556d; display: flex; flex-direction: column; gap: 6px"><li>Entity-rich service and location pages</li><li>Local editorial placements and links</li><li>AI-assisted drafting, human-edited</li></ul></div>
+<div class="rise" style="border-top: 1px solid #b9cbdd; padding-top: 20px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.35">Growth dashboards</h3><p style="margin: 0; color: #46556d">One place to see calls, direction requests, form fills and revenue, so reputation work is judged on business outcomes.</p><ul style="margin: 0; padding-left: 20px; color: #46556d; display: flex; flex-direction: column; gap: 6px"><li>Call and direction-request attribution</li><li>Review and ranking trend reporting</li><li>Monthly strategy reviews with your lead</li></ul></div>
+<div class="rise" style="background: #ffffff; border: 1px solid #c9d7e4; border-radius: 8px; padding: 28px; display: flex; flex-direction: column; justify-content: center; gap: 16px"><h3 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: 24px; line-height: 1.35">Not sure where to start?</h3><p style="margin: 0; color: #46556d">Ask for a free visibility audit. We look at your listings, reviews and rankings, then tell you what we would do first.</p><a href="#access" class="btn" style="background: #2358a5; color: #ffffff; text-decoration: none; font-weight: 600; font-size: 16px; padding: 14px 26px; border-radius: 4px; align-self: flex-start">Get a free visibility audit</a></div>
+</div>
+</div>
+</section>
+
+<section style="background: #fbfdfe;">
+<div style="max-width: 1216px; margin: 0 auto; padding: 104px 24px; display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 48px 72px">
+<div class="rise" style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 20px"><h2 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: clamp(30px, 3.8vw, 48px); line-height: 1.14; letter-spacing: -0.025em; text-wrap: balance">Built for local business owners</h2><p style="margin: 0; font-size: 19px; color: #46556d; text-wrap: pretty">When someone searches “near me”, your Google Maps listing and your reviews decide whether they walk in. We make that first impression work for any local business, from one storefront to twenty.</p></div>
+<ul class="rise" style="flex: 1 1 440px; min-width: 0; margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 0 32px"><li style="border-top: 1px solid #d3dfe9; padding: 16px 0; font-weight: 500">Restaurants and cafés</li><li style="border-top: 1px solid #d3dfe9; padding: 16px 0; font-weight: 500">Dental and medical clinics</li><li style="border-top: 1px solid #d3dfe9; padding: 16px 0; font-weight: 500">Salons and spas</li><li style="border-top: 1px solid #d3dfe9; padding: 16px 0; font-weight: 500">Home and trade services</li><li style="border-top: 1px solid #d3dfe9; padding: 16px 0; font-weight: 500">Retail storefronts</li><li style="border-top: 1px solid #d3dfe9; padding: 16px 0; font-weight: 500">Gyms and studios</li><li style="border-top: 1px solid #d3dfe9; padding: 16px 0; font-weight: 500">Real estate and short-stay</li><li style="border-top: 1px solid #d3dfe9; padding: 16px 0; font-weight: 500">Auto and workshops</li></ul>
+</div>
+</div>
+</section>
+
+<section aria-label="In-house AI" style="background: #0c1426; color: #ffffff;">
+<div style="max-width: 1216px; margin: 0 auto; padding: 104px 24px; display: flex; flex-direction: column; gap: 56px">
+<div class="rise" style="display: flex; flex-direction: column; gap: 20px; max-width: 760px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: clamp(30px, 3.8vw, 48px); line-height: 1.14; letter-spacing: -0.025em; text-wrap: balance; color: #ffffff">The GMB glass box</h2>
+<p style="margin: 0; font-size: 19px; color: #c0ccde; text-wrap: pretty">Most agencies work from templates. We wrote the software our team operates on, so every listing, review and search signal is watched continuously and acted on with judgement, not guesswork.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 40px 48px">
+<div class="rise" style="flex: 1 1 320px; min-width: 0; border-top: 1px solid #33425f; padding-top: 24px; display: flex; flex-direction: column; gap: 14px"><h3 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.35; color: #ffffff">Signals we monitor</h3><ul style="margin: 0; padding-left: 20px; color: #c0ccde; display: flex; flex-direction: column; gap: 6px"><li>Google Business Profile attributes</li><li>Local pack and geo-grid rank movement</li><li>Review velocity, sentiment and response time</li><li>Brand mentions across the open web</li></ul></div>
+<div class="rise" style="flex: 1 1 320px; min-width: 0; border-top: 1px solid #33425f; padding-top: 24px; display: flex; flex-direction: column; gap: 14px"><h3 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.35; color: #ffffff">What that gives you</h3><ul style="margin: 0; padding-left: 20px; color: #c0ccde; display: flex; flex-direction: column; gap: 6px"><li>Attribute and category drift detected the day it happens</li><li>Review triage inside minutes, not business days</li><li>Geo-grid rank tracking across every service area</li></ul></div>
+<div class="rise" style="flex: 1 1 320px; min-width: 0; border-top: 1px solid #33425f; padding-top: 24px; display: flex; flex-direction: column; gap: 14px"><h3 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.35; color: #ffffff">In-house AI, governed by humans</h3><p style="margin: 0; color: #c0ccde">Our tooling watches your signals and drafts the work. Senior strategists approve it. It is developed and backed by the technical infrastructure of Lunad Digital Portal LLC, for enterprise-grade reliability.</p></div>
+</div>
+</div>
+</section>
+
+<section style="background: #fbfdfe;">
+<div style="max-width: 1216px; margin: 0 auto; padding: 104px 24px; display: flex; flex-direction: column; gap: 56px">
+<div class="rise" style="display: flex; flex-direction: column; gap: 20px; max-width: 760px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: clamp(30px, 3.8vw, 48px); line-height: 1.14; letter-spacing: -0.025em; text-wrap: balance">Four phases. No black boxes.</h2>
+<p style="margin: 0; font-size: 19px; color: #46556d; text-wrap: pretty">When our team runs the work, every engagement follows the same rhythm, so you always know what is being done, why, and what it produced.</p>
+</div>
+<ol style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr)); gap: 40px 36px">
+<li class="rise" style="border-top: 2px solid #2358a5; padding-top: 18px; display: flex; flex-direction: column; gap: 8px"><span aria-hidden="true" style="font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: 30px; line-height: 1.1; color: #2358a5">1</span><h3 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.35">Audit and baseline</h3><p style="margin: 0; color: #46556d">We map every listing, review platform and ranking signal, then set the baseline your growth is measured against.</p></li>
+<li class="rise" style="border-top: 2px solid #2358a5; padding-top: 18px; display: flex; flex-direction: column; gap: 8px"><span aria-hidden="true" style="font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: 30px; line-height: 1.1; color: #2358a5">2</span><h3 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.35">Architecture</h3><p style="margin: 0; color: #46556d">A tailored plan across profile, content, citations and review operations, sequenced by impact, not by deliverable count.</p></li>
+<li class="rise" style="border-top: 2px solid #2358a5; padding-top: 18px; display: flex; flex-direction: column; gap: 8px"><span aria-hidden="true" style="font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: 30px; line-height: 1.1; color: #2358a5">3</span><h3 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.35">Deployment</h3><p style="margin: 0; color: #46556d">Our strategists and AI systems execute together, with human approval on every public-facing action.</p></li>
+<li class="rise" style="border-top: 2px solid #2358a5; padding-top: 18px; display: flex; flex-direction: column; gap: 8px"><span aria-hidden="true" style="font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: 30px; line-height: 1.1; color: #2358a5">4</span><h3 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.35">Compounding</h3><p style="margin: 0; color: #46556d">Monthly reviews, refreshed content and continuous monitoring, so visibility keeps building instead of plateauing.</p></li>
+</ol>
+</div>
+</section>
+
 <section id="benefits" style="background: #f3f8fb; border-top: 1px solid #dde6ee; border-bottom: 1px solid #dde6ee">
 <div style="max-width: 1216px; margin: 0 auto; padding: 104px 24px; display: flex; flex-direction: column; gap: 56px">
 <h2 class="rise" style="margin: 0; max-width: 760px; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: clamp(30px, 3.8vw, 48px); line-height: 1.14; letter-spacing: -0.025em; text-wrap: balance">What you get when you register</h2>
@@ -183,6 +259,42 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #00ad
 <div class="rise" style="border-top: 2px solid #2358a5; padding-top: 20px; display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-size: 21px; font-weight: 600; line-height: 1.35">Your team has the right access</h3><p style="margin: 0; color: #46556d">Invite colleagues as managers or viewers. The activity log keeps a record of important actions.</p></div>
 <div class="rise" style="border-top: 2px solid #2358a5; padding-top: 20px; display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-size: 21px; font-weight: 600; line-height: 1.35">Your Google account stays yours</h3><p style="margin: 0; color: #46556d">You connect it yourself and can revoke access at any time. Access tokens are stored with AES-256 encryption.</p></div>
 </div>
+</div>
+</section>
+
+<section id="about" style="background: #fbfdfe;">
+<div style="max-width: 1216px; margin: 0 auto; padding: 104px 24px; display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 32px 72px">
+<div class="rise" style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 20px"><h2 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: clamp(30px, 3.8vw, 48px); line-height: 1.14; letter-spacing: -0.025em; text-wrap: balance">Reputation, engineered. Marketing meets machine learning.</h2></div>
+<div class="rise" style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 18px"><p style="margin: 0; color: #46556d">Pulse ORM is more than a digital agency. We are a technology-first marketing firm for online reputation management, digital visibility and measurable growth. Standard marketing practices were not enough to stay ahead of search algorithms, so we built our own technology.</p><p style="margin: 0; color: #46556d">We pair our in-house AI tools with experienced SEO experts, designers and media buyers to give you one unified approach. Whether you are a local storefront or a growing enterprise, Pulse ORM and Lunad Digital Portal LLC provide the heartbeat for your digital success.</p></div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 28px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: 28px; line-height: 1.35">How we operate</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 44px 48px">
+<div class="rise" style="border-top: 1px solid #d3dfe9; padding-top: 20px; display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.35">Technology first</h3><p style="margin: 0; color: #46556d">Our tooling is built in-house, so the strategy we sell is the strategy our own systems execute.</p></div>
+<div class="rise" style="border-top: 1px solid #d3dfe9; padding-top: 20px; display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.35">Human judgement</h3><p style="margin: 0; color: #46556d">SEO experts, designers and media buyers work alongside the AI. No automated action ships without review.</p></div>
+<div class="rise" style="border-top: 1px solid #d3dfe9; padding-top: 20px; display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.35">Measurable growth</h3><p style="margin: 0; color: #46556d">We report on calls, visits, enquiries and revenue, not vanity impressions.</p></div>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 28px">
+<div style="max-width: 760px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: 28px; line-height: 1.35">Built to be trusted by serious businesses</h3><p style="margin: 0; color: #46556d">Reputation work touches revenue, hiring and legal exposure. It deserves a partner with real corporate structure behind it.</p></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 44px 48px">
+<div class="rise" style="border-top: 1px solid #d3dfe9; padding-top: 20px; display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.35">Established corporate entity</h3><p style="margin: 0; color: #46556d">Pulse ORM operates as a division of Lunad Digital Portal LLC, with the contracts, invoicing and governance that enterprise procurement expects.</p></div>
+<div class="rise" style="border-top: 1px solid #d3dfe9; padding-top: 20px; display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.35">Infrastructure we control</h3><p style="margin: 0; color: #46556d">Our monitoring and reporting systems run on infrastructure managed by Lunad Digital.</p></div>
+<div class="rise" style="border-top: 1px solid #d3dfe9; padding-top: 20px; display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.35">Human oversight, always</h3><p style="margin: 0; color: #46556d">AI drafts, flags and prioritises. Senior strategists approve every public response, removal request and editorial placement.</p></div>
+</div>
+</div>
+<div id="lunad" class="rise" style="background: #f3f8fb; border: 1px solid #d3dfe9; border-radius: 8px; padding: clamp(24px, 4vw, 48px); display: flex; flex-wrap: wrap; gap: 40px 64px">
+<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 16px"><h3 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: 28px; line-height: 1.35">Lunad Digital Portal LLC</h3><p style="margin: 0; color: #46556d">Lunad Digital Portal LLC is the established digital technology company behind Pulse ORM. It builds and operates the systems that power its group’s client services, from hosting and data pipelines to the reporting clients see.</p><p style="margin: 0; color: #46556d">That infrastructure made a different kind of marketing firm possible: one that monitors reputation continuously, acts on what it observes and can prove it worked. Lunad Digital provides the engineering, governance and commercial structure. Pulse ORM provides the strategy and the operating team.</p><p style="margin: 0; color: #46556d">For corporate, legal, procurement or partnership enquiries, write to <a href="mailto:info@pulseorm.com">info@pulseorm.com</a> and we will route your message to the right team.</p></div>
+<dl style="flex: 1 1 340px; min-width: 0; margin: 0; display: flex; flex-direction: column"><div style="border-top: 1px solid #c9d7e4; padding: 12px 0"><dt style="font-size: 15px; color: #46556d">Company</dt><dd style="margin: 2px 0 0; font-weight: 500">Pulse ORM, a division of Lunad Digital Portal LLC</dd></div><div style="border-top: 1px solid #c9d7e4; padding: 12px 0"><dt style="font-size: 15px; color: #46556d">Registered in</dt><dd style="margin: 2px 0 0; font-weight: 500">United Arab Emirates</dd></div><div style="border-top: 1px solid #c9d7e4; padding: 12px 0"><dt style="font-size: 15px; color: #46556d">Principal office</dt><dd style="margin: 2px 0 0; font-weight: 500">Dubai</dd></div><div style="border-top: 1px solid #c9d7e4; padding: 12px 0"><dt style="font-size: 15px; color: #46556d">Parent company focus</dt><dd style="margin: 2px 0 0; font-weight: 500">Digital infrastructure and technology services</dd></div><div style="border-top: 1px solid #c9d7e4; padding: 12px 0"><dt style="font-size: 15px; color: #46556d">Contracts, invoicing and data processing</dt><dd style="margin: 2px 0 0; font-weight: 500">Handled by Lunad Digital Portal LLC as the contracting entity</dd></div><div style="border-top: 1px solid #c9d7e4; padding: 12px 0"><dt style="font-size: 15px; color: #46556d">Response time</dt><dd style="margin: 2px 0 0; font-weight: 500">Within one business day, Sunday to Thursday</dd></div></dl>
+</div>
+</div>
+</section>
+
+<section aria-label="Next step" style="background: #2358a5; color: #ffffff">
+<div class="rise" style="max-width: 1216px; margin: 0 auto; padding: 72px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 32px 64px">
+<div style="flex: 1 1 520px; min-width: 0; max-width: 700px; display: flex; flex-direction: column; gap: 16px"><h2 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: clamp(30px, 3.8vw, 48px); line-height: 1.14; letter-spacing: -0.025em; text-wrap: balance">Ready to engineer your reputation?</h2><p style="margin: 0; font-size: 19px; color: #ffffff; text-wrap: pretty">Tell us where you operate and what is being said about you. We will come back with a visibility audit and a clear plan, with no obligation.</p></div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px"><a href="#access" class="inv" style="background: #ffffff; color: #2358a5; text-decoration: none; font-weight: 600; font-size: 16px; padding: 15px 26px; border-radius: 4px">Book a strategy call</a><a href="mailto:info@pulseorm.com" class="onblue" style="color: #ffffff; font-weight: 500">info@pulseorm.com</a></div>
 </div>
 </section>
 
@@ -200,32 +312,44 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #00ad
 </ol>
 <div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
 <div class="rise" style="background: #ffffff; border: 1px solid #c9d7e4; border-radius: 8px; padding: 32px; display: flex; flex-direction: column; gap: 20px">
-<h3 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: 27px; letter-spacing: -0.02em; line-height: 1.2">Request sign-up</h3>
+<h3 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: 27px; letter-spacing: -0.02em; line-height: 1.2">Request sign-up or a call</h3>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 500">What would you like?<select name="want" data-field style="font: inherit; font-size: 16px; font-weight: 400; color: #131f36; background: #ffffff; padding: 12px 14px; border: 1px solid #8495ab; border-radius: 4px; width: 100%; box-sizing: border-box; min-height: 48px"><option>A Pulse ORM account</option><option>A strategy call</option><option>A free visibility audit</option></select></label>
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 500">Your name<input type="text" autocomplete="name" name="name" data-field style="font: inherit; font-size: 16px; font-weight: 400; color: #131f36; background: #ffffff; padding: 12px 14px; border: 1px solid #8495ab; border-radius: 4px; width: 100%; box-sizing: border-box"></label>
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 500">Business name<input type="text" autocomplete="organization" name="business" data-field style="font: inherit; font-size: 16px; font-weight: 400; color: #131f36; background: #ffffff; padding: 12px 14px; border: 1px solid #8495ab; border-radius: 4px; width: 100%; box-sizing: border-box"></label>
-<label style="display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 500">Email for your invitation<input type="email" autocomplete="email" name="email" data-field style="font: inherit; font-size: 16px; font-weight: 400; color: #131f36; background: #ffffff; padding: 12px 14px; border: 1px solid #8495ab; border-radius: 4px; width: 100%; box-sizing: border-box"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 500">Email<input type="email" autocomplete="email" name="email" data-field style="font: inherit; font-size: 16px; font-weight: 400; color: #131f36; background: #ffffff; padding: 12px 14px; border: 1px solid #8495ab; border-radius: 4px; width: 100%; box-sizing: border-box"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 500">Phone (optional)<input type="tel" autocomplete="tel" name="phone" data-field style="font: inherit; font-size: 16px; font-weight: 400; color: #131f36; background: #ffffff; padding: 12px 14px; border: 1px solid #8495ab; border-radius: 4px; width: 100%; box-sizing: border-box"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 500">Type of business<select name="kind" data-field style="font: inherit; font-size: 16px; font-weight: 400; color: #131f36; background: #ffffff; padding: 12px 14px; border: 1px solid #8495ab; border-radius: 4px; width: 100%; box-sizing: border-box; min-height: 48px"><option value="">Select one</option><option>Restaurant or café</option><option>Clinic or healthcare</option><option>Salon or spa</option><option>Home or trade services</option><option>Retail store</option><option>Gym or studio</option><option>Real estate</option><option>Other local business</option></select></label>
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 500">Number of locations<input type="text" inputmode="numeric" name="locations" data-field style="font: inherit; font-size: 16px; font-weight: 400; color: #131f36; background: #ffffff; padding: 12px 14px; border: 1px solid #8495ab; border-radius: 4px; width: 100%; box-sizing: border-box"></label>
-<a id="email-request" href="mailto:info@pulseorm.com?subject=Pulse%20ORM%20sign-up%20request" class="btn" style="background: #2358a5; color: #ffffff; text-decoration: none; text-align: center; font-weight: 600; font-size: 16px; padding: 14px 24px; border-radius: 4px">Open email request</a>
-<p style="margin: 0; font-size: 15px; color: #46556d">This opens your email app with the details filled in, addressed to info@pulseorm.com.</p>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 500">What do you need help with?<textarea rows="4" name="help" data-field style="font: inherit; font-size: 16px; font-weight: 400; color: #131f36; background: #ffffff; padding: 12px 14px; border: 1px solid #8495ab; border-radius: 4px; width: 100%; box-sizing: border-box; resize: vertical"></textarea></label>
+<a id="email-request" href="mailto:info@pulseorm.com?subject=Pulse%20ORM%20request" class="btn" style="background: #2358a5; color: #ffffff; text-decoration: none; text-align: center; font-weight: 600; font-size: 16px; padding: 14px 24px; border-radius: 4px">Open email request</a>
+<p style="margin: 0; font-size: 15px; color: #46556d">This opens your email app with the details filled in, addressed to info@pulseorm.com. By sending it you agree to our <a href="privacy.html">Privacy Policy</a>. We never sell your details.</p>
 </div>
 </div>
 </div>
 </section>
 
 <footer style="border-top: 1px solid #dde6ee; background: #f3f8fb; font-size: 16px; color: #46556d">
-<div style="max-width: 1216px; margin: 0 auto; padding: 72px 24px 56px; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 48px 72px">
-<div style="flex: 2 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<div style="max-width: 1216px; margin: 0 auto; padding: 72px 24px 56px; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 48px 56px">
+<div style="flex: 2 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
 <img src="assets/logo.png" alt="Pulse ORM" style="width: 160px; height: 34px; display: block">
 <h2 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: 21px; line-height: 1.35; letter-spacing: -0.01em; color: #131f36">Google Business Profile management and online reputation software</h2>
-<p style="margin: 0; text-wrap: pretty">Pulse ORM is an online reputation management (ORM) platform for businesses in Dubai and across the UAE. Manage every Google Business Profile listing from one dashboard, reply to Google reviews with AI-assisted drafts, schedule Google posts and update business information across multiple locations.</p>
+<p style="margin: 0; text-wrap: pretty">Technology-first online reputation management, digital visibility and measurable growth. Pulse ORM is an online reputation management (ORM) platform for businesses in Dubai and across the UAE. Manage every Google Business Profile listing from one dashboard, reply to Google reviews with AI-assisted drafts, schedule Google posts and update business information across multiple locations.</p>
 <p style="margin: 0; text-wrap: pretty">Local SEO tools show how you perform in nearby searches: a Google Maps rank tracker with geo-grid heatmaps, keyword position tracking, competitor analysis and business directory monitoring.</p>
 </div>
 <nav aria-label="Footer" style="flex: 1 1 160px; min-width: 0; display: flex; flex-direction: column; gap: 4px">
 <h2 style="margin: 0 0 8px; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: 18px; color: #131f36">Pulse ORM</h2>
 <a href="#features" style="color: #46556d; text-decoration: none; padding: 6px 0">What it does</a>
+<a href="#services" style="color: #46556d; text-decoration: none; padding: 6px 0">Services</a>
 <a href="#benefits" style="color: #46556d; text-decoration: none; padding: 6px 0">Benefits</a>
+<a href="#about" style="color: #46556d; text-decoration: none; padding: 6px 0">About</a>
 <a href="#access" style="color: #46556d; text-decoration: none; padding: 6px 0">Request sign-up</a>
 <a href="https://pulseorm.com/login" style="color: #46556d; text-decoration: none; padding: 6px 0">Log in</a>
+</nav>
+<nav aria-label="Legal" style="flex: 1 1 160px; min-width: 0; display: flex; flex-direction: column; gap: 4px">
+<h2 style="margin: 0 0 8px; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: 18px; color: #131f36">Legal</h2>
+<a href="privacy.html" style="color: #46556d; text-decoration: none; padding: 6px 0">Privacy Policy</a>
+<a href="terms.html" style="color: #46556d; text-decoration: none; padding: 6px 0">Terms of Service</a>
+<a href="#lunad" style="color: #46556d; text-decoration: none; padding: 6px 0">Lunad Digital Portal LLC</a>
 </nav>
 <div style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
 <h2 style="margin: 0; font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; font-size: 18px; color: #131f36">Contact</h2>
@@ -234,7 +358,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #00ad
 <span>Email: <a href="mailto:info@pulseorm.com">info@pulseorm.com</a></span>
 </div>
 </div>
-<div style="border-top: 1px solid #d3dfe9"><p class="by" style="max-width: 1216px; margin: 0 auto; padding: 24px 24px 28px; font-size: 15px">Powered by Lunad Digital Portal LLC</p></div>
+<div style="border-top: 1px solid #d3dfe9"><p class="by" style="max-width: 1216px; margin: 0 auto; padding: 24px 24px 28px; font-size: 15px">Powered by Lunad Digital Portal LLC. © 2026 Pulse ORM. All rights reserved.</p></div>
 </footer>
 
 <a class="wa" href="https://wa.me/97142832133?text=I%20would%20like%20to%20know%20more%20about%20Pulse%20ORM" target="_blank" rel="noopener" aria-label="Chat with Pulse ORM on WhatsApp" style="position: fixed; right: 28px; bottom: 28px; z-index: 40; display: flex; align-items: center; box-sizing: border-box; padding: 4px; border-radius: 999px; color: #131f36; text-decoration: none; font-size: 16px; font-weight: 600; line-height: 1.2;"><img src="assets/whatsapp.svg" alt="" style="display: block; flex: none; width: 60px; height: 60px"><span class="walabel" aria-hidden="true">Chat on WhatsApp</span></a>
@@ -244,6 +368,6 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #00ad
 <div id="zoom-box"><img id="zoom-img" alt=""></div>
 </div>
 </div>
-<script src="assets/site.js"></script>
+<script src="assets/site.js?v=2"></script>
 </body>
 </html>

@@ -37,20 +37,23 @@ zoom.addEventListener('keydown', (e) => {
   }
 });
 
-// Fill the sign-up request email from the form
+// Fill the request email from the form
 const EMAIL = 'info@pulseorm.com';
 const request = document.getElementById('email-request');
 const fields = [...document.querySelectorAll('[data-field]')];
 
 function updateRequest() {
   const v = Object.fromEntries(fields.map((f) => [f.name, f.value.trim()]));
-  const subject = 'Pulse ORM sign-up request' + (v.business ? ': ' + v.business : '');
+  const subject = 'Pulse ORM request: ' + v.want + (v.business ? ', ' + v.business : '');
   const body = [
-    'Hello Pulse ORM team,', '', 'Please set up an account for us.', '',
+    'Hello Pulse ORM team,', '', 'I would like: ' + v.want, '',
     'Name: ' + v.name,
     'Business name: ' + v.business,
-    'Email for the invitation: ' + v.email,
-    'Number of locations: ' + v.locations,
+    'Email: ' + v.email,
+    'Phone: ' + v.phone,
+    'Type of business: ' + v.kind,
+    'Number of locations: ' + v.locations, '',
+    'What we need help with: ' + v.help,
   ].join('\r\n');
   request.href = `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 }
