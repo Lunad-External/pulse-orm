@@ -23,16 +23,59 @@ $$('[data-tab]').forEach((tab) => tab.addEventListener('click', () => {
   });
   $$('[data-panel]').forEach((el) => { el.style.display = el.dataset.panel === tab.dataset.tab ? 'flex' : 'none'; });
 }));
-$$('[data-feature]').forEach((feature) => feature.addEventListener('click', () => {
-  const panel = feature.closest('[data-panel]');
-  $$('[data-feature]', panel).forEach((el) => {
-    const on = el === feature;
+
+function showFeature(panel, next) {
+  const features = $$('[data-feature]', panel);
+  const index = (next + features.length) % features.length;
+  panel.dataset.index = index;
+  features.forEach((el, i) => {
+    const on = i === index;
     el.setAttribute('aria-pressed', on);
     el.style.background = on ? '#ffffff' : 'transparent';
     el.style.borderColor = on ? '#9dbbdf' : 'transparent';
   });
-  $$('[data-shot]', panel).forEach((el) => { el.style.display = el.dataset.shot === feature.dataset.feature ? 'block' : 'none'; });
+  $$('[data-shot]', panel).forEach((el, i) => {
+    el.setAttribute('aria-hidden', i !== index);
+    el.tabIndex = i === index ? 0 : -1;
+  });
+  $('[data-track]', panel).style.transform = `translateX(${-100 * index}%)`;
+}
+
+// Move to the next feature every 4 seconds. Pauses while the pointer or keyboard focus is
+// on a feature or its screenshot, while a pop-up is open, and for visitors who reduce motion.
+const FEATURE_TIME = 4000;
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+let featureTimer;
+let held = false;
+function scheduleFeature() {
+  clearTimeout(featureTimer);
+  if (held || reducedMotion.matches || !$('#zoom').hidden || !$('#signup').hidden) return;
+  featureTimer = setTimeout(() => {
+    const panel = $$('[data-panel]').find((el) => el.style.display !== 'none');
+    showFeature(panel, Number(panel.dataset.index || 0) + 1);
+    scheduleFeature();
+  }, FEATURE_TIME);
+}
+function hold(on) {
+  held = on;
+  scheduleFeature();
+}
+$$('[data-feature]').forEach((feature) => feature.addEventListener('click', () => {
+  const panel = feature.closest('[data-panel]');
+  showFeature(panel, $$('[data-feature]', panel).indexOf(feature));
+  scheduleFeature();
 }));
+$$('[data-hold]').forEach((area) => {
+  area.addEventListener('mouseenter', () => hold(true));
+  area.addEventListener('mouseleave', () => hold(false));
+  area.addEventListener('focusin', (e) => { if (e.target.matches(':focus-visible')) hold(true); });
+  area.addEventListener('focusout', () => hold(false));
+});
+$$('[data-tab]').forEach((tab) => tab.addEventListener('click', scheduleFeature));
+new MutationObserver(scheduleFeature).observe($('#zoom'), { attributeFilter: ['hidden'] });
+new MutationObserver(scheduleFeature).observe($('#signup'), { attributeFilter: ['hidden'] });
+reducedMotion.addEventListener('change', scheduleFeature);
+scheduleFeature();
 
 // Enlarge screenshots
 const zoom = $('#zoom');
